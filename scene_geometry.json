@@ -1,0 +1,2109 @@
+{
+  "source": "EyeofAngle Cyberwave Universal Schema export; numeric box primitives only",
+  "units": "m",
+  "crossing": {
+    "x_min": -2.0,
+    "x_max": 2.0,
+    "y_min": -7.0,
+    "y_max": 7.0
+  },
+  "box_primitives": [
+    {
+      "name": "main_road",
+      "position": [
+        0.0,
+        0.0,
+        0.1
+      ],
+      "size": [
+        80.0,
+        14.0,
+        0.2
+      ],
+      "color": [
+        0.1882,
+        0.2039,
+        0.2314
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "south_sidewalk",
+      "position": [
+        0.0,
+        -10.0,
+        0.225
+      ],
+      "size": [
+        80.0,
+        6.0,
+        0.25
+      ],
+      "color": [
+        0.7098,
+        0.6549,
+        0.5922
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "north_sidewalk",
+      "position": [
+        0.0,
+        10.0,
+        0.225
+      ],
+      "size": [
+        80.0,
+        6.0,
+        0.25
+      ],
+      "color": [
+        0.7098,
+        0.6549,
+        0.5922
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "zebra_01",
+      "position": [
+        0.0,
+        -6.5,
+        0.205
+      ],
+      "size": [
+        4.0,
+        0.5,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "zebra_02",
+      "position": [
+        0.0,
+        -5.5,
+        0.205
+      ],
+      "size": [
+        4.0,
+        0.5,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "zebra_03",
+      "position": [
+        0.0,
+        -4.5,
+        0.205
+      ],
+      "size": [
+        4.0,
+        0.5,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "zebra_04",
+      "position": [
+        0.0,
+        -3.5,
+        0.205
+      ],
+      "size": [
+        4.0,
+        0.5,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "zebra_05",
+      "position": [
+        0.0,
+        -2.5,
+        0.205
+      ],
+      "size": [
+        4.0,
+        0.5,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "zebra_06",
+      "position": [
+        0.0,
+        -1.5,
+        0.205
+      ],
+      "size": [
+        4.0,
+        0.5,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "zebra_07",
+      "position": [
+        0.0,
+        -0.5,
+        0.205
+      ],
+      "size": [
+        4.0,
+        0.5,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "zebra_08",
+      "position": [
+        0.0,
+        0.5,
+        0.205
+      ],
+      "size": [
+        4.0,
+        0.5,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "zebra_09",
+      "position": [
+        0.0,
+        1.5,
+        0.205
+      ],
+      "size": [
+        4.0,
+        0.5,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "zebra_10",
+      "position": [
+        0.0,
+        2.5,
+        0.205
+      ],
+      "size": [
+        4.0,
+        0.5,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "zebra_11",
+      "position": [
+        0.0,
+        3.5,
+        0.205
+      ],
+      "size": [
+        4.0,
+        0.5,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "zebra_12",
+      "position": [
+        0.0,
+        4.5,
+        0.205
+      ],
+      "size": [
+        4.0,
+        0.5,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "zebra_13",
+      "position": [
+        0.0,
+        5.5,
+        0.205
+      ],
+      "size": [
+        4.0,
+        0.5,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "zebra_14",
+      "position": [
+        0.0,
+        6.5,
+        0.205
+      ],
+      "size": [
+        4.0,
+        0.5,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "west_stop_line",
+      "position": [
+        -4.0,
+        -3.5,
+        0.205
+      ],
+      "size": [
+        0.3,
+        7.0,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "east_stop_line",
+      "position": [
+        4.0,
+        3.5,
+        0.205
+      ],
+      "size": [
+        0.3,
+        7.0,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "eoa_temp_base",
+      "position": [
+        -2.8,
+        -8.5,
+        0.56
+      ],
+      "size": [
+        0.44,
+        0.6,
+        0.12
+      ],
+      "color": [
+        0.0863,
+        0.3059,
+        0.3882
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "eoa_temp_body",
+      "position": [
+        -2.8,
+        -8.5,
+        1.17
+      ],
+      "size": [
+        0.44,
+        0.46,
+        1.1
+      ],
+      "color": [
+        0.0235,
+        0.7137,
+        0.8314
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "eoa_temp_camera",
+      "position": [
+        -2.8,
+        -8.255,
+        1.6
+      ],
+      "size": [
+        0.12,
+        0.03,
+        0.07
+      ],
+      "color": [
+        0.0588,
+        0.0902,
+        0.1647
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "eoa_temp_handle",
+      "position": [
+        -2.8,
+        -8.88,
+        1.25
+      ],
+      "size": [
+        0.07,
+        0.3,
+        0.06
+      ],
+      "color": [
+        0.2,
+        0.2549,
+        0.3333
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "eoa_temp_ring_front",
+      "position": [
+        -2.8,
+        -8.264,
+        1.43
+      ],
+      "size": [
+        0.46,
+        0.012,
+        0.035
+      ],
+      "color": [
+        0.1451,
+        0.3882,
+        0.9216
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "eoa_temp_ring_back",
+      "position": [
+        -2.8,
+        -8.736,
+        1.43
+      ],
+      "size": [
+        0.46,
+        0.012,
+        0.035
+      ],
+      "color": [
+        0.1451,
+        0.3882,
+        0.9216
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "eoa_temp_ring_left",
+      "position": [
+        -3.026,
+        -8.5,
+        1.43
+      ],
+      "size": [
+        0.012,
+        0.46,
+        0.035
+      ],
+      "color": [
+        0.1451,
+        0.3882,
+        0.9216
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "eoa_temp_ring_right",
+      "position": [
+        -2.574,
+        -8.5,
+        1.43
+      ],
+      "size": [
+        0.012,
+        0.46,
+        0.035
+      ],
+      "color": [
+        0.1451,
+        0.3882,
+        0.9216
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "lane_s_01",
+      "position": [
+        -35.0,
+        -3.5,
+        0.205
+      ],
+      "size": [
+        3.0,
+        0.12,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "lane_s_02",
+      "position": [
+        -27.0,
+        -3.5,
+        0.205
+      ],
+      "size": [
+        3.0,
+        0.12,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "lane_s_03",
+      "position": [
+        -19.0,
+        -3.5,
+        0.205
+      ],
+      "size": [
+        3.0,
+        0.12,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "lane_s_04",
+      "position": [
+        -11.0,
+        -3.5,
+        0.205
+      ],
+      "size": [
+        3.0,
+        0.12,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "lane_s_05",
+      "position": [
+        11.0,
+        -3.5,
+        0.205
+      ],
+      "size": [
+        3.0,
+        0.12,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "lane_s_06",
+      "position": [
+        19.0,
+        -3.5,
+        0.205
+      ],
+      "size": [
+        3.0,
+        0.12,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "lane_s_07",
+      "position": [
+        27.0,
+        -3.5,
+        0.205
+      ],
+      "size": [
+        3.0,
+        0.12,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "lane_s_08",
+      "position": [
+        35.0,
+        -3.5,
+        0.205
+      ],
+      "size": [
+        3.0,
+        0.12,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "lane_n_01",
+      "position": [
+        -35.0,
+        3.5,
+        0.205
+      ],
+      "size": [
+        3.0,
+        0.12,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "lane_n_02",
+      "position": [
+        -27.0,
+        3.5,
+        0.205
+      ],
+      "size": [
+        3.0,
+        0.12,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "lane_n_03",
+      "position": [
+        -19.0,
+        3.5,
+        0.205
+      ],
+      "size": [
+        3.0,
+        0.12,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "lane_n_04",
+      "position": [
+        -11.0,
+        3.5,
+        0.205
+      ],
+      "size": [
+        3.0,
+        0.12,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "lane_n_05",
+      "position": [
+        11.0,
+        3.5,
+        0.205
+      ],
+      "size": [
+        3.0,
+        0.12,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "lane_n_06",
+      "position": [
+        19.0,
+        3.5,
+        0.205
+      ],
+      "size": [
+        3.0,
+        0.12,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "lane_n_07",
+      "position": [
+        27.0,
+        3.5,
+        0.205
+      ],
+      "size": [
+        3.0,
+        0.12,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "lane_n_08",
+      "position": [
+        35.0,
+        3.5,
+        0.205
+      ],
+      "size": [
+        3.0,
+        0.12,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "center_w_s",
+      "position": [
+        -22.0,
+        -0.12,
+        0.205
+      ],
+      "size": [
+        36.0,
+        0.1,
+        0.01
+      ],
+      "color": [
+        0.9804,
+        0.8,
+        0.0824
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "center_w_n",
+      "position": [
+        -22.0,
+        0.12,
+        0.205
+      ],
+      "size": [
+        36.0,
+        0.1,
+        0.01
+      ],
+      "color": [
+        0.9804,
+        0.8,
+        0.0824
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "center_e_s",
+      "position": [
+        22.0,
+        -0.12,
+        0.205
+      ],
+      "size": [
+        36.0,
+        0.1,
+        0.01
+      ],
+      "color": [
+        0.9804,
+        0.8,
+        0.0824
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "center_e_n",
+      "position": [
+        22.0,
+        0.12,
+        0.205
+      ],
+      "size": [
+        36.0,
+        0.1,
+        0.01
+      ],
+      "color": [
+        0.9804,
+        0.8,
+        0.0824
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "edge_sw",
+      "position": [
+        -21.0,
+        -7.0,
+        0.205
+      ],
+      "size": [
+        38.0,
+        0.12,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "edge_se",
+      "position": [
+        21.0,
+        -7.0,
+        0.205
+      ],
+      "size": [
+        38.0,
+        0.12,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "edge_nw",
+      "position": [
+        -21.0,
+        7.0,
+        0.205
+      ],
+      "size": [
+        38.0,
+        0.12,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "edge_ne",
+      "position": [
+        21.0,
+        7.0,
+        0.205
+      ],
+      "size": [
+        38.0,
+        0.12,
+        0.01
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "shop_s_w",
+      "position": [
+        -16.0,
+        -12.8,
+        1.85
+      ],
+      "size": [
+        5.15,
+        0.15,
+        3.0
+      ],
+      "color": [
+        0.9176,
+        0.6078,
+        0.4039
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "shop_s_e",
+      "position": [
+        16.0,
+        -12.8,
+        1.85
+      ],
+      "size": [
+        5.15,
+        0.15,
+        3.0
+      ],
+      "color": [
+        0.498,
+        0.7373,
+        0.6078
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "shop_n_w",
+      "position": [
+        -16.0,
+        12.8,
+        1.85
+      ],
+      "size": [
+        5.15,
+        0.15,
+        3.0
+      ],
+      "color": [
+        0.898,
+        0.7373,
+        0.3804
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "shop_n_e",
+      "position": [
+        16.0,
+        12.8,
+        1.85
+      ],
+      "size": [
+        5.15,
+        0.15,
+        3.0
+      ],
+      "color": [
+        0.6118,
+        0.6667,
+        0.8314
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "vendor_01",
+      "position": [
+        -9.0,
+        -11.5,
+        0.495
+      ],
+      "size": [
+        1.4,
+        0.8,
+        0.05
+      ],
+      "color": [
+        0.9098,
+        0.4745,
+        0.1412
+      ],
+      "joint_type": "floating"
+    },
+    {
+      "name": "vendor_02",
+      "position": [
+        9.0,
+        -11.5,
+        0.495
+      ],
+      "size": [
+        1.4,
+        0.8,
+        0.05
+      ],
+      "color": [
+        0.851,
+        0.2745,
+        0.3961
+      ],
+      "joint_type": "floating"
+    },
+    {
+      "name": "vendor_03",
+      "position": [
+        8.0,
+        11.5,
+        0.495
+      ],
+      "size": [
+        1.4,
+        0.8,
+        0.05
+      ],
+      "color": [
+        0.6588,
+        0.3333,
+        0.7176
+      ],
+      "joint_type": "floating"
+    },
+    {
+      "name": "background_s_w",
+      "position": [
+        -27.0,
+        -20.0,
+        4.0
+      ],
+      "size": [
+        10.25,
+        0.25,
+        8.0
+      ],
+      "color": [
+        0.7373,
+        0.6824,
+        0.6118
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "background_s_e",
+      "position": [
+        27.0,
+        -20.0,
+        3.0
+      ],
+      "size": [
+        10.25,
+        0.25,
+        6.0
+      ],
+      "color": [
+        0.7608,
+        0.6745,
+        0.5804
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "background_n_w",
+      "position": [
+        -27.0,
+        20.0,
+        3.5
+      ],
+      "size": [
+        10.25,
+        0.25,
+        7.0
+      ],
+      "color": [
+        0.7373,
+        0.7294,
+        0.6627
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "background_n_e",
+      "position": [
+        27.0,
+        20.0,
+        4.5
+      ],
+      "size": [
+        10.25,
+        0.25,
+        9.0
+      ],
+      "color": [
+        0.6667,
+        0.7098,
+        0.7333
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "streetlamp_sw",
+      "position": [
+        -24.0,
+        -8.0,
+        0.55
+      ],
+      "size": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "color": [
+        0.2784,
+        0.3333,
+        0.4118
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "streetlamp_se",
+      "position": [
+        24.0,
+        -8.0,
+        0.55
+      ],
+      "size": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "color": [
+        0.2784,
+        0.3333,
+        0.4118
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "streetlamp_nw",
+      "position": [
+        -24.0,
+        8.0,
+        0.55
+      ],
+      "size": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "color": [
+        0.2784,
+        0.3333,
+        0.4118
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "streetlamp_ne",
+      "position": [
+        24.0,
+        8.0,
+        0.55
+      ],
+      "size": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "color": [
+        0.2784,
+        0.3333,
+        0.4118
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "traffic_car_01",
+      "position": [
+        -8.0,
+        -5.25,
+        0.95
+      ],
+      "size": [
+        4.2,
+        1.8,
+        1.5
+      ],
+      "color": [
+        0.9373,
+        0.2667,
+        0.2667
+      ],
+      "joint_type": "floating"
+    },
+    {
+      "name": "traffic_car_02",
+      "position": [
+        16.0,
+        -1.75,
+        0.95
+      ],
+      "size": [
+        4.2,
+        1.8,
+        1.5
+      ],
+      "color": [
+        0.1451,
+        0.3882,
+        0.9216
+      ],
+      "joint_type": "floating"
+    },
+    {
+      "name": "traffic_car_03",
+      "position": [
+        -16.0,
+        1.75,
+        0.95
+      ],
+      "size": [
+        4.2,
+        1.8,
+        1.5
+      ],
+      "color": [
+        0.8863,
+        0.9098,
+        0.9412
+      ],
+      "joint_type": "floating"
+    },
+    {
+      "name": "traffic_bus_01",
+      "position": [
+        -24.0,
+        -5.25,
+        1.7
+      ],
+      "size": [
+        11.0,
+        2.5,
+        3.0
+      ],
+      "color": [
+        0.9176,
+        0.3451,
+        0.0471
+      ],
+      "joint_type": "floating"
+    },
+    {
+      "name": "traffic_bus_02",
+      "position": [
+        24.0,
+        5.25,
+        1.7
+      ],
+      "size": [
+        11.0,
+        2.5,
+        3.0
+      ],
+      "color": [
+        0.9843,
+        0.5725,
+        0.2353
+      ],
+      "joint_type": "floating"
+    },
+    {
+      "name": "traffic_truck_01",
+      "position": [
+        -29.0,
+        -1.75,
+        1.7
+      ],
+      "size": [
+        8.0,
+        2.4,
+        3.0
+      ],
+      "color": [
+        0.5725,
+        0.251,
+        0.0549
+      ],
+      "joint_type": "floating"
+    },
+    {
+      "name": "traffic_truck_02",
+      "position": [
+        29.0,
+        1.75,
+        1.7
+      ],
+      "size": [
+        8.0,
+        2.4,
+        3.0
+      ],
+      "color": [
+        0.6314,
+        0.3843,
+        0.0275
+      ],
+      "joint_type": "floating"
+    },
+    {
+      "name": "traffic_moto_01",
+      "position": [
+        -7.0,
+        -1.75,
+        0.8
+      ],
+      "size": [
+        2.0,
+        0.65,
+        1.2
+      ],
+      "color": [
+        0.5765,
+        0.2,
+        0.9176
+      ],
+      "joint_type": "floating"
+    },
+    {
+      "name": "traffic_moto_02",
+      "position": [
+        8.0,
+        -5.25,
+        0.8
+      ],
+      "size": [
+        2.0,
+        0.65,
+        1.2
+      ],
+      "color": [
+        0.6588,
+        0.3333,
+        0.9686
+      ],
+      "joint_type": "floating"
+    },
+    {
+      "name": "traffic_moto_03",
+      "position": [
+        8.0,
+        1.75,
+        0.8
+      ],
+      "size": [
+        2.0,
+        0.65,
+        1.2
+      ],
+      "color": [
+        0.4941,
+        0.1333,
+        0.8078
+      ],
+      "joint_type": "floating"
+    },
+    {
+      "name": "traffic_moto_04",
+      "position": [
+        -8.0,
+        5.25,
+        0.8
+      ],
+      "size": [
+        2.0,
+        0.65,
+        1.2
+      ],
+      "color": [
+        0.7529,
+        0.5176,
+        0.9882
+      ],
+      "joint_type": "floating"
+    },
+    {
+      "name": "traffic_auto_01",
+      "position": [
+        -16.0,
+        -1.75,
+        1.05
+      ],
+      "size": [
+        2.6,
+        1.3,
+        1.7
+      ],
+      "color": [
+        0.0863,
+        0.6392,
+        0.2902
+      ],
+      "joint_type": "floating"
+    },
+    {
+      "name": "traffic_auto_02",
+      "position": [
+        16.0,
+        5.25,
+        1.05
+      ],
+      "size": [
+        2.6,
+        1.3,
+        1.7
+      ],
+      "color": [
+        0.1333,
+        0.7725,
+        0.3686
+      ],
+      "joint_type": "floating"
+    },
+    {
+      "name": "traffic_auto_03",
+      "position": [
+        -29.0,
+        5.25,
+        1.05
+      ],
+      "size": [
+        2.6,
+        1.3,
+        1.7
+      ],
+      "color": [
+        0.0824,
+        0.502,
+        0.2392
+      ],
+      "joint_type": "floating"
+    },
+    {
+      "name": "traffic_cycle_01",
+      "position": [
+        33.0,
+        -5.25,
+        0.75
+      ],
+      "size": [
+        1.8,
+        0.5,
+        1.1
+      ],
+      "color": [
+        0.051,
+        0.5804,
+        0.5333
+      ],
+      "joint_type": "floating"
+    },
+    {
+      "name": "traffic_cycle_02",
+      "position": [
+        -33.0,
+        1.75,
+        0.75
+      ],
+      "size": [
+        1.8,
+        0.5,
+        1.1
+      ],
+      "color": [
+        0.0784,
+        0.7216,
+        0.651
+      ],
+      "joint_type": "floating"
+    },
+    {
+      "name": "tactile_south",
+      "position": [
+        0.0,
+        -7.2,
+        0.3575
+      ],
+      "size": [
+        4.0,
+        0.4,
+        0.015
+      ],
+      "color": [
+        0.9176,
+        0.702,
+        0.0314
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "tactile_north",
+      "position": [
+        0.0,
+        7.2,
+        0.3575
+      ],
+      "size": [
+        4.0,
+        0.4,
+        0.015
+      ],
+      "color": [
+        0.9176,
+        0.702,
+        0.0314
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "signal_south_pole",
+      "position": [
+        2.6,
+        -7.4,
+        2.294
+      ],
+      "size": [
+        0.35,
+        0.35,
+        0.288
+      ],
+      "color": [
+        0.1176,
+        0.1608,
+        0.2314
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "signal_north_pole",
+      "position": [
+        -2.6,
+        7.4,
+        2.294
+      ],
+      "size": [
+        0.35,
+        0.35,
+        0.288
+      ],
+      "color": [
+        0.1176,
+        0.1608,
+        0.2314
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "signal_south_ped_head",
+      "position": [
+        2.6,
+        -7.25,
+        2.775
+      ],
+      "size": [
+        0.25,
+        0.18,
+        0.35
+      ],
+      "color": [
+        0.1333,
+        0.7725,
+        0.3686
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "signal_north_ped_head",
+      "position": [
+        -2.6,
+        7.25,
+        2.775
+      ],
+      "size": [
+        0.25,
+        0.18,
+        0.35
+      ],
+      "color": [
+        0.1333,
+        0.7725,
+        0.3686
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "centerline_1",
+      "position": [
+        0.0,
+        -0.05,
+        0.2025
+      ],
+      "size": [
+        60.0,
+        0.1,
+        0.005
+      ],
+      "color": [
+        1.0,
+        0.8431,
+        0.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "centerline_2",
+      "position": [
+        0.0,
+        0.05,
+        0.2025
+      ],
+      "size": [
+        60.0,
+        0.1,
+        0.005
+      ],
+      "color": [
+        1.0,
+        0.8431,
+        0.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "edge_line_south",
+      "position": [
+        0.0,
+        -7.0,
+        0.2025
+      ],
+      "size": [
+        60.0,
+        0.1,
+        0.005
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "edge_line_north",
+      "position": [
+        0.0,
+        7.0,
+        0.2025
+      ],
+      "size": [
+        60.0,
+        0.1,
+        0.005
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "dash_s_1",
+      "position": [
+        -27.0,
+        -3.5,
+        0.2025
+      ],
+      "size": [
+        4.0,
+        0.1,
+        0.005
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "dash_s_2",
+      "position": [
+        -21.0,
+        -3.5,
+        0.2025
+      ],
+      "size": [
+        4.0,
+        0.1,
+        0.005
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "dash_s_3",
+      "position": [
+        -15.0,
+        -3.5,
+        0.2025
+      ],
+      "size": [
+        4.0,
+        0.1,
+        0.005
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "dash_s_4",
+      "position": [
+        -9.0,
+        -3.5,
+        0.2025
+      ],
+      "size": [
+        4.0,
+        0.1,
+        0.005
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "dash_s_5",
+      "position": [
+        9.0,
+        -3.5,
+        0.2025
+      ],
+      "size": [
+        4.0,
+        0.1,
+        0.005
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "dash_s_6",
+      "position": [
+        15.0,
+        -3.5,
+        0.2025
+      ],
+      "size": [
+        4.0,
+        0.1,
+        0.005
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "dash_s_7",
+      "position": [
+        21.0,
+        -3.5,
+        0.2025
+      ],
+      "size": [
+        4.0,
+        0.1,
+        0.005
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "dash_s_8",
+      "position": [
+        27.0,
+        -3.5,
+        0.2025
+      ],
+      "size": [
+        4.0,
+        0.1,
+        0.005
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "dash_n_1",
+      "position": [
+        -27.0,
+        3.5,
+        0.2025
+      ],
+      "size": [
+        4.0,
+        0.1,
+        0.005
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "dash_n_2",
+      "position": [
+        -21.0,
+        3.5,
+        0.2025
+      ],
+      "size": [
+        4.0,
+        0.1,
+        0.005
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "dash_n_3",
+      "position": [
+        -15.0,
+        3.5,
+        0.2025
+      ],
+      "size": [
+        4.0,
+        0.1,
+        0.005
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "dash_n_4",
+      "position": [
+        -9.0,
+        3.5,
+        0.2025
+      ],
+      "size": [
+        4.0,
+        0.1,
+        0.005
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "dash_n_5",
+      "position": [
+        9.0,
+        3.5,
+        0.2025
+      ],
+      "size": [
+        4.0,
+        0.1,
+        0.005
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "dash_n_6",
+      "position": [
+        15.0,
+        3.5,
+        0.2025
+      ],
+      "size": [
+        4.0,
+        0.1,
+        0.005
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "dash_n_7",
+      "position": [
+        21.0,
+        3.5,
+        0.2025
+      ],
+      "size": [
+        4.0,
+        0.1,
+        0.005
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "dash_n_8",
+      "position": [
+        27.0,
+        3.5,
+        0.2025
+      ],
+      "size": [
+        4.0,
+        0.1,
+        0.005
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "stop_line_south",
+      "position": [
+        -3.0,
+        -3.5,
+        0.2025
+      ],
+      "size": [
+        0.5,
+        7.0,
+        0.005
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    },
+    {
+      "name": "stop_line_north",
+      "position": [
+        3.0,
+        3.5,
+        0.2025
+      ],
+      "size": [
+        0.5,
+        7.0,
+        0.005
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_type": "fixed"
+    }
+  ],
+  "source_counts": {
+    "procedural_links": 118,
+    "unique_procedural_links": 116,
+    "ambiguous_primitive_names_skipped": 2,
+    "declared_sensors": 5,
+    "declared_actuators": 0
+  }
+}
