@@ -4,6 +4,10 @@ A reproducible, non-actuating research prototype extending Arbaz's November 2026
 
 **AI assistance disclosure:** The December 27 replay, tests, documentation and video were developed with AI assistance at Arbaz's request. The November scene is the existing work; the replay is new. The original scene has not been overwritten.
 
+## Demo
+
+[Watch or download the 48-second generated replay video](https://github.com/Arbaz-hai/Eye-of-Angle-Replay/blob/main/artifacts/eye-of-angle-offline-demo.mp4).
+
 ## Run
 
 From the repository root with Python 3.10+:
