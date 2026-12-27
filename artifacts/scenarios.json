@@ -1,0 +1,90 @@
+[
+  {
+    "scenario": "Approaching vehicle",
+    "label": "MODEL CONFLICT",
+    "signal": "walk",
+    "window_s": 6,
+    "uncertain": false,
+    "conflicts": [
+      {
+        "name": "car",
+        "entry_s": 2.487,
+        "exit_s": 3.513
+      }
+    ]
+  },
+  {
+    "scenario": "Opposite direction",
+    "label": "MODEL CONFLICT",
+    "signal": "walk",
+    "window_s": 6,
+    "uncertain": false,
+    "conflicts": [
+      {
+        "name": "bus",
+        "entry_s": 2.786,
+        "exit_s": 4.929
+      }
+    ]
+  },
+  {
+    "scenario": "Stopped across crossing",
+    "label": "MODEL CONFLICT",
+    "signal": "walk",
+    "window_s": 6,
+    "uncertain": false,
+    "conflicts": [
+      {
+        "name": "stopped car",
+        "entry_s": 0.0,
+        "exit_s": null
+      }
+    ]
+  },
+  {
+    "scenario": "Traffic clearing",
+    "label": "NO CONFLICT IN MODEL",
+    "signal": "walk",
+    "window_s": 6,
+    "uncertain": false,
+    "conflicts": []
+  },
+  {
+    "scenario": "Stale sensor input",
+    "label": "DATA UNAVAILABLE",
+    "signal": "walk",
+    "window_s": 6,
+    "uncertain": true,
+    "conflicts": []
+  },
+  {
+    "scenario": "Incomplete coverage",
+    "label": "DATA UNAVAILABLE",
+    "signal": "walk",
+    "window_s": 6,
+    "uncertain": true,
+    "conflicts": []
+  },
+  {
+    "scenario": "Signal stop",
+    "label": "SIGNAL STOP",
+    "signal": "stop",
+    "window_s": 6,
+    "uncertain": false,
+    "conflicts": []
+  },
+  {
+    "scenario": "Uncertainty reaches crossing",
+    "label": "MODEL CONFLICT",
+    "signal": "walk",
+    "window_s": 6,
+    "uncertain": false,
+    "conflicts": [
+      {
+        "name": "uncertain",
+        "entry_s": 0.0,
+        "exit_s": null
+      }
+    ]
+  }
+]
